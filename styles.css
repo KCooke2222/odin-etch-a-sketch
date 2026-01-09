@@ -1,0 +1,20 @@
+body {
+    display: flex;
+    justify-content: center;
+}
+
+#grid-container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 600px;
+    height: 600px;
+}
+
+.cell {
+    flex: 0 0 6.25%;
+    /* 100% ÷ 16 = 6.25% per cell */
+    aspect-ratio: 1 / 1;
+    /* keeps square shape */
+    border: 1px solid black;
+    box-sizing: border-box;
+}
